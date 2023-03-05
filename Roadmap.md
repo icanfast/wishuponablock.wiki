@@ -1,4 +1,4 @@
-In a nutshell, I'm trying to introduce guidline tetris features. Some of them (bags, both rotations, 180, poor man's harddrop) already have been realised. The following will come:
+In a nutshell, I'm trying to introduce guidline tetris features.
 - Both rotations - DONE
 - 180 rotation - DONE
 - Hard drop - SORT OF DONE
