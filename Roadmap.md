@@ -14,4 +14,4 @@ In a nutshell, I'm trying to introduce guidline tetris features.
 - Ghost piece and proper hard drop
 - Hold
 - Preview 5
-- Blitz scoring
+- Custom scoring
