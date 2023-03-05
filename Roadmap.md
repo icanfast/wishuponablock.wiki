@@ -13,5 +13,4 @@ In a nutshell, I'm trying to introduce guidline tetris features. Some of them (b
 - Ghost piece and proper hard drop
 - Hold
 - Preview 5
-- SRS spawning rotation - DONE
 - Blitz scoring
