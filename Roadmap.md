@@ -15,3 +15,5 @@ In a nutshell, I'm trying to introduce guidline tetris features.
 - Hold
 - Preview 5
 - Customisable scoring
+- Sounds
+- Delayed piece locking
