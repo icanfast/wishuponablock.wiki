@@ -5,7 +5,7 @@ In a nutshell, I'm trying to introduce guidline tetris features.
 - 7 bag - DONE
 - Comic Sans - REMOVED
 - SRS piece rotations - DONE
-- Customise controls - SORT OF DONE
+- Customisable controls - SORT OF DONE
 - Replay and markup tools
 - Fix the bug which sometimes leaves empty lines
 - Fix the bug which lets the piece escape over the top of the matrix and causes game lost
@@ -14,4 +14,4 @@ In a nutshell, I'm trying to introduce guidline tetris features.
 - Ghost piece and proper hard drop
 - Hold
 - Preview 5
-- Custom scoring
+- Customisable scoring
