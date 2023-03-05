@@ -6,7 +6,7 @@ In a nutshell, I'm trying to introduce guidline tetris features. Some of them (b
 - Comic Sans - REMOVED
 - SRS piece rotations - DONE
 - Customise controls - WIP
-- Replay and markup tools - WIP
+- Replay and markup tools
 - Fix the bug which sometimes leaves empty lines
 - Auto repeat (+ DAS, ARR settings)
 - SRS kickback
