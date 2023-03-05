@@ -9,7 +9,7 @@ In a nutshell, I'm trying to introduce guidline tetris features. Some of them (b
 - Replay and markup tools
 - Fix the bug which sometimes leaves empty lines
 - Auto repeat (+ DAS, ARR settings)
-- SRS kickback
+- SRS wall kicks
 - Ghost piece and proper hard drop
 - Hold
 - Preview 5
