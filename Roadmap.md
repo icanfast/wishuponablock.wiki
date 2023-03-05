@@ -1,0 +1,17 @@
+In a nutshell, I'm trying to introduce guidline tetris features. Some of them (bags, both rotations, 180, poor man's harddrop) already have been realised. The following will come:
+- Both rotations - DONE
+- 180 rotation - DONE
+- Hard drop - SORT OF DONE
+- 7 bag - DONE
+- Comic Sans - REMOVED
+- SRS piece rotations - DONE
+- Customise controls - SORT OF DONE
+- Replay and markup tools
+- Fix the bug which sometimes leaves empty lines
+- Fix the bug which lets the piece escape over the top of the matrix and causes game lost
+- Auto repeat (+ DAS, ARR settings)
+- SRS wall kicks
+- Ghost piece and proper hard drop
+- Hold
+- Preview 5
+- Blitz scoring
