@@ -8,7 +8,7 @@ In a nutshell, I'm trying to introduce guidline tetris features.
 - Customisable controls - SORT OF DONE
 - Replay and markup tools
 - Fix the bug which sometimes leaves empty lines
-- Fix the bug which lets the piece escape over the top of the matrix and causes game lost
+- Fix the bug which lets the piece escape over the top of the matrix and causes game lost - WIP
 - Auto repeat (+ DAS, ARR settings)
 - SRS wall kicks
 - Ghost piece and proper hard drop
