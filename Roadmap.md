@@ -16,4 +16,5 @@ In a nutshell, I'm trying to introduce guidline tetris features.
 - Preview 5
 - Customisable scoring
 - Sounds
-- Lock delay - WIP
+- Lock delay - DONE
+- Build executables/packages
