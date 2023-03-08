@@ -11,9 +11,9 @@ In a nutshell, I'm trying to introduce guidline tetris features.
 - Fix the bug which lets the piece escape over the top of the matrix and causes game lost - WIP
 - Auto repeat (+ DAS, ARR settings)
 - SRS wall kicks
-- Ghost piece and proper hard drop
+- Ghost piece and proper hard drop - WIP
 - Hold
 - Preview 5
 - Customisable scoring
 - Sounds
-- Lock delay
+- Lock delay - WIP
